@@ -1,3 +1,5 @@
+![188253746-e2119d15-6b00-4c5b-9e71-5d74ecf84a1d](https://user-images.githubusercontent.com/54029083/189798525-d6c852a6-b2e4-4f18-aad7-3018724200aa.png)
+
 ## Descripción general
 
 **Camini-Toons** es una aplicación web para realizar animaciones vectoriales en 2D. Provee herramientas que permiten la producción de animaciones al estilo tradicional (cuadro a cuadro) como también la posibilidad de crear “marionetas” animables al estilo de Rick and Morty o Bojack Horseman.
