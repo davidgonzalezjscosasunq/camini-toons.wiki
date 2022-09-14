@@ -4,4 +4,4 @@
 
 ![Diagrama de arquitectura 2](https://user-images.githubusercontent.com/54029083/190060365-b5eb459e-d6a3-4ac8-b258-f714e3d8d757.png)
 
-![Diagrama de arquitectura 3](https://user-images.githubusercontent.com/54029083/190060602-c1db680a-6d6e-4dc6-a513-8736c0f3a085.png)
+![Diagrama de arquitectura 3](https://user-images.githubusercontent.com/54029083/190064536-a28de7ee-40f8-4fef-846b-dc465ce5f52b.png)
