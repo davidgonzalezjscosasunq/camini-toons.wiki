@@ -32,5 +32,5 @@ El hecho de ser una aplicación web le brinda dos ventajas competitivas sobre ot
 * Extensión para trabajar con sonidos
 * Agregar la posibilidad de realizar animaciones de forma colaborativa entre varias personas trabajando concurrentemente en una misma animación
 
-## Tablero de Trello
+## Tablero con user stories
 [https://trello.com/b/CZ3pECzD/camini-toons](https://trello.com/b/CZ3pECzD/camini-toons)
