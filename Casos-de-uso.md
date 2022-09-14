@@ -1,3 +1,3 @@
 ## Casos de uso
 
-![Casos de uso](https://user-images.githubusercontent.com/54029083/190039284-ec2b81e7-a567-4c7b-920f-42aa6ea890e2.png)
+![Casos de uso - entrega 1](https://user-images.githubusercontent.com/54029083/190062609-73f805cb-61cb-456c-a583-ae88c1050aa1.png)
