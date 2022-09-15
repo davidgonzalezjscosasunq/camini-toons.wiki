@@ -10,6 +10,12 @@
 
 ### Segundo momento: el usuario inicia la reproducción de la animación
 
+1. El usuario presiona un **botón para iniciar la reproducción**, lo que dispara un envio de mensaje a la instancia de **CaminiToons** con tal fin
+2. **CaminiToons** le indica a la animación que debe comenzar a reproducirse
+3. La instancia de **AnimationDocument** se prepara para comenzar y se pone en modo reproducción cambiando su estado por un **PlayingAnimationState**
+
 ![Diagrama de arquitectura 2](https://user-images.githubusercontent.com/54029083/190060365-b5eb459e-d6a3-4ac8-b258-f714e3d8d757.png)
+
+### Tercer momento: comienza la reproducción
 
 ![Diagrama de arquitectura 3](https://user-images.githubusercontent.com/54029083/190064536-a28de7ee-40f8-4fef-846b-dc465ce5f52b.png)
