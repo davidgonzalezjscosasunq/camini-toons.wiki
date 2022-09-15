@@ -5,7 +5,7 @@
 ### Dibujar
 * El usuario puede **dibujar** sobre el lienzo utilizando la **herramienta lapiz**
 * El usuario puede **seleccionar** dibujos con una **herramienta de selección**
-* El usuario puede **borrar** un dibujo seleccionado precionando la tecla **delete**
+* El usuario puede **borrar** un dibujo seleccionado precionando la **tecla delete**
 
 ### Realizar animación cuadro a cuadro
 * El usuario puede **crear** nuevos **cuadros** para dibujar
